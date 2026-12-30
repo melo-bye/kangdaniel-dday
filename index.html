@@ -188,8 +188,8 @@
   // daysLeft: 전역까지 남은 날. 전역 당일은 0, 전역 다음 날은 -1
   function getMessage(daysLeft) {
     // TODO(human): 남은 날수에 따라 다른 문구를 return 하도록 이 아래에 조건을 추가하세요.
-
-    return '햇살 좋은 여름날, 웃으며 만나요!';
+    if(daysLeft === 0) return '우리 이제 만나!';
+    return '행복한 기다림';
   }
 
   function render() {
